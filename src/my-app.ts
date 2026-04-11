@@ -1,7 +1,6 @@
-import { route } from '@aurelia/router';
+import { routes } from '@aurelia/router';
 
-@route({
-  routes: [
+@routes([
     {
       path: ['', 'welcome'],
       component: () => import('./welcome-page'),
@@ -12,7 +11,6 @@ import { route } from '@aurelia/router';
       component: () => import('./about-page'),
       title: 'About',
     },
-  ],
-})
+  ])
 export class MyApp {
 }
